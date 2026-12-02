@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://ledgeredge.co.za/</loc>
-  </url>
+  <url><loc>https://ledgeredge.co.za/tax-calculator/</loc></url>
+  <url><loc>https://ledgeredge.co.za/payroll/</loc></url>
+  <url><loc>https://ledgeredge.co.za/uif-coida/</loc></url>
+  <url><loc>https://ledgeredge.co.za/tax-returns/</loc></url>
+  <url><loc>https://ledgeredge.co.za/privacy/</loc></url>
+  <url><loc>https://ledgeredge.co.za/</loc></url>
 </urlset>
